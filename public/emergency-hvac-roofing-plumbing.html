@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regional Emergency HVAC, Roof Replacement &amp; Commercial Plumbing Cost Calculator | RBVIV Systems</title>
+  <meta name="description" content="Calculate regional emergency HVAC repair and SEER2 replacement costs, architectural shingle/standing-seam metal/TPO roof replacement estimates, and 24/7 commercial plumbing dispatch pricing.">
+  <meta name="author" content="RBVIV Systems">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RBVIV Systems",
+        "url": "https://github.com/raybv-iv",
+        "email": "ops@rbviv-x402.workers.dev"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Regional Emergency HVAC, Roof Replacement & Commercial Plumbing Estimator",
+        "url": "https://raybv-iv.github.io/marketcall-paypercall-calculators-hub/emergency-hvac-roofing-plumbing.html",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much do regional labor multipliers shift HVAC, roof replacement, and emergency plumbing prices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Compared to the US national baseline (1.00x), Southeast markets average 0.94x, Midwest 0.98x, Southwest 1.04x, Northeast 1.22x, and West Coast metros 1.28x due to prevailing licensed trade wages, permit fees, and disposal costs. After-hours 24/7 emergency HVAC or plumbing dispatch typically adds $145 to $295."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="home-services">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#1E293B"/>
+          <path d="M8 9L18 28L23 18.5L13.5 9H8Z" fill="#38BDF8"/>
+          <path d="M28 9L18 28L23 18.5L28 9Z" fill="#10B981"/>
+        </svg>
+        <span>RBVIV Systems • Inbound Estimator Suite</span>
+      </a>
+      <nav class="nav-links" aria-label="Pay-Per-Call Verticals"><a href="./index.html" class="">Pay-Per-Call Hub</a><a href="./commercial-trucking-insurance.html" class="">FMCSA Commercial Trucking</a><a href="./emergency-hvac-roofing-plumbing.html" class="active">Emergency HVAC, Roofing & Plumbing</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>Regional Emergency HVAC, Roof Replacement &amp; Commercial Plumbing Estimator</h1>
+      <p>Select your trade vertical, US region, system tonnage/roofing squares, and urgency tier to compute instant low/median/high cost bands—with optional 100% consumer-initiated inbound dispatch routing.</p>
+    </section>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Project &amp; Regional Dispatch Inputs</h2>
+        <div class="form-group">
+          <label for="hsVertical">Trade Vertical</label>
+          <select id="hsVertical">
+            <option value="emergency_hvac" selected>Emergency HVAC Repair &amp; SEER2 System Replacement</option>
+            <option value="roof_replacement">Full Roof Replacement &amp; Storm Restoration (Squares)</option>
+            <option value="emergency_plumbing">24/7 Emergency &amp; Commercial Plumbing / Sewer</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="hsRegion">US Regional Labor &amp; Permit Market</label>
+          <select id="hsRegion">
+            <option value="southeast" selected>Southeast (0.94x — FL, GA, SC, NC, TN, AL)</option>
+            <option value="midwest">Midwest (0.98x — OH, IL, MI, IN, WI, MN)</option>
+            <option value="southwest">Southwest &amp; Mountain (1.04x — TX, AZ, NV, CO, OK)</option>
+            <option value="northeast">Northeast (1.22x — NY, NJ, PA, MA, CT)</option>
+            <option value="west_coast">West Coast (1.28x — CA, WA, OR)</option>
+          </select>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="hsScale" id="hsScaleLabel">System Size (Tons / Squares / Units)</label>
+            <input type="number" id="hsScale" value="3.5" min="1" max="150" step="0.5">
+            <span class="hint">HVAC: Tons (1.5–15) • Roof: Squares (100 sq ft = 1 sq, e.g. 24) • Plumbing: Fixtures/10-ft</span>
+          </div>
+          <div class="form-group">
+            <label for="hsTier">Scope / Material Tier</label>
+            <select id="hsTier">
+              <option value="repair">Emergency Repair / Hydro-Jet / Patch</option>
+              <option value="standard" selected>Standard Replacement (SEER2 AC / Arch. Shingle / Water Heater)</option>
+              <option value="premium">Premium / Heavy Commercial (Variable Heat Pump / Metal Roof / Trenchless CIPP)</option>
+              <option value="commercial_tpo">Commercial Flat Roof TPO / EPDM Membrane</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="hsUrgency">Dispatch Window</label>
+          <select id="hsUrgency">
+            <option value="after_hours" selected>24/7 Nights / Weekend / Storm Emergency Dispatch</option>
+            <option value="standard_hours">Scheduled Standard Business Hours</option>
+          </select>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="hsDownloadMd">Download Written Estimate (.md)</button>
+          <button type="button" class="btn btn-outline" id="hsDownloadCsv">Download CSV Breakdown (.csv)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Live Regional Cost Band &amp; Inbound Dispatch Slot</h2>
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-label">Regional Median Estimate</div>
+            <div class="kpi-val" id="hsMedianKpi">$7,280</div>
+            <div class="kpi-sub" id="hsScopeSub">3.5-Ton Full SEER2 Replacement</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Low – High Contractor Band</div>
+            <div class="kpi-val" id="hsRangeKpi">$6,195 – $8,365</div>
+            <div class="kpi-sub" id="hsRegionSub">Southeast (0.94x multiplier)</div>
+          </div>
+        </div>
+
+        <div class="ppc-slot" id="hsPpcSlot" data-ppc-slot="emergency_hvac" data-ppc-network="Service Direct">
+          <div class="ppc-slot-header" id="hsPpcHeader">Service Direct Inbound Dispatch Slot</div>
+          <a class="ppc-call-btn" id="hsPpcLink" href="tel:+18445550192">Call Local Licensed Dispatch: 1-844-555-0192</a>
+          <p class="ppc-disclosure" id="hsPpcDisclosure">24/7 Live Regional HVAC Dispatch • 100% consumer-initiated inbound call</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Regional HVAC, Roof Replacement &amp; Emergency Plumbing Price Matrix (2026–2027)</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Factual Regional Median Benchmarks Across 5 US Trade Labor Markets</caption>
+          <thead>
+            <tr>
+              <th scope="col">Project Benchmark</th>
+              <th scope="col" class="num">Southeast (0.94x)</th>
+              <th scope="col" class="num">Midwest (0.98x)</th>
+              <th scope="col" class="num">Southwest (1.04x)</th>
+              <th scope="col" class="num">Northeast (1.22x)</th>
+              <th scope="col" class="num">West Coast (1.28x)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>3.5-Ton SEER2 Central AC / Heat Pump Install</td>
+              <td class="num">$6,675</td>
+              <td class="num">$6,960</td>
+              <td class="num">$7,385</td>
+              <td class="num">$8,665</td>
+              <td class="num">$9,090</td>
+            </tr>
+            <tr>
+              <td>25-Square Architectural Shingle Roof Tear-Off</td>
+              <td class="num">$12,090</td>
+              <td class="num">$12,605</td>
+              <td class="num">$13,380</td>
+              <td class="num">$15,695</td>
+              <td class="num">$16,465</td>
+            </tr>
+            <tr>
+              <td>25-Square Standing-Seam Metal Roof Install</td>
+              <td class="num">$21,750</td>
+              <td class="num">$22,675</td>
+              <td class="num">$24,065</td>
+              <td class="num">$28,230</td>
+              <td class="num">$29,620</td>
+            </tr>
+            <tr>
+              <td>Trenchless Main Sewer CIPP Relining (40 lin. ft)</td>
+              <td class="num">$4,980</td>
+              <td class="num">$5,190</td>
+              <td class="num">$5,510</td>
+              <td class="num">$6,465</td>
+              <td class="num">$6,780</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container header-row">
+      <div>
+        <strong>RBVIV Systems</strong> • Zero-TCPA Consumer-Initiated Inbound Pay-Per-Call Estimator Network v2.0.0<br>
+        Contact: <a href="mailto:ops@rbviv-x402.workers.dev">ops@rbviv-x402.workers.dev</a> • GitHub: <a href="https://github.com/raybv-iv" target="_blank" rel="noopener">https://github.com/raybv-iv</a>
+      </div>
+      <div>100% Client-Side Estimates • Zero Phone Lead Capture Forms • Zero Outbound Dialing</div>
+    </div>
+  </footer>
+  <script src="./assets/ppc-config.js"></script>
+  <script src="./assets/engine.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

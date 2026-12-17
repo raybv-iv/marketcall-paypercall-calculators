@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FMCSA Motor Carrier Authority &amp; Commercial Fleet Insurance Renewal Calculator | RBVIV Systems</title>
+  <meta name="description" content="Calculate FMCSA commercial truck insurance renewal premiums under 49 CFR 387.9 ($750k, $1M, $5M Hazmat), physical damage, 20% down + 10 installments, and download the 60-day renewal cliff checklist.">
+  <meta name="author" content="RBVIV Systems">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RBVIV Systems",
+        "url": "https://github.com/raybv-iv",
+        "email": "ops@rbviv-x402.workers.dev"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "FMCSA Motor Carrier Authority & Commercial Fleet Insurance Renewal Estimator",
+        "url": "https://raybv-iv.github.io/marketcall-paypercall-calculators-hub/commercial-trucking-insurance.html",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What are the federal FMCSA minimum primary liability limits under 49 CFR § 387.9?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under 49 CFR § 387.9, for-hire interstate motor carriers operating vehicles ≥10,001 lbs GVWR must carry $750,000 minimum financial responsibility for non-hazardous general freight (though freight brokers routinely require $1,000,000), $1,000,000 for oil and motor-vehicle/auto haulers, and $5,000,000 for bulk hazardous materials. Vehicles under 10,001 lbs hauling non-hazardous freight require $300,000 under 49 CFR § 387.303."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="trucking">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#1E293B"/>
+          <path d="M8 9L18 28L23 18.5L13.5 9H8Z" fill="#38BDF8"/>
+          <path d="M28 9L18 28L23 18.5L28 9Z" fill="#10B981"/>
+        </svg>
+        <span>RBVIV Systems • Inbound Estimator Suite</span>
+      </a>
+      <nav class="nav-links" aria-label="Pay-Per-Call Verticals"><a href="./index.html" class="">Pay-Per-Call Hub</a><a href="./commercial-trucking-insurance.html" class="active">FMCSA Commercial Trucking</a><a href="./emergency-hvac-roofing-plumbing.html" class="">Emergency HVAC, Roofing & Plumbing</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>FMCSA Motor Carrier Authority &amp; Commercial Fleet Insurance Renewal Estimator</h1>
+      <p>Estimate annual per-unit and total fleet renewal premiums across 49 CFR § 387.9 liability filings, motor truck cargo, and physical damage—plus a 1-click downloadable <strong>60-Day Renewal Cliff Checklist</strong>.</p>
+    </section>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Fleet &amp; USDOT Authority Profile</h2>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="trUnits">Active Power Units (Tractors / Box Trucks)</label>
+            <input type="number" id="trUnits" value="3" min="1" max="250" step="1">
+          </div>
+          <div class="form-group">
+            <label for="trValue">Avg. Stated Truck + Trailer Value ($)</label>
+            <input type="number" id="trValue" value="95000" min="15000" step="5000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="trCargo">Cargo Commodity &amp; 49 CFR § 387.9 Filing Class</label>
+          <select id="trCargo">
+            <option value="general_dry_van" selected>General Freight — Dry Van ($750k FMCSA / $1M Broker Standard)</option>
+            <option value="reefer_refrigerated">Refrigerated / Reefer Freight (+Reefer Breakdown)</option>
+            <option value="auto_hauler_oil">Auto Hauler / Oil Transport ($1,000,000 FMCSA Minimum)</option>
+            <option value="hazmat_bulk">Bulk Hazardous Materials ($5,000,000 FMCSA Minimum)</option>
+            <option value="light_box_truck">Light Box Truck / Sprinter &lt;10,001 lbs ($300k FMCSA / $1M Broker)</option>
+          </select>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="trAuthAge">USDOT / MC Authority Tenure</label>
+            <select id="trAuthAge">
+              <option value="new_venture">New Venture (&lt;12 Months Active)</option>
+              <option value="mid_1to3">1 – 3 Years Continuous Authority</option>
+              <option value="established_3plus" selected>3+ Years Established Authority</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="trRadius">Operating Radius</label>
+            <select id="trRadius">
+              <option value="local">Local (&lt;50 Miles)</option>
+              <option value="regional">Regional (50 – 300 Miles)</option>
+              <option value="long_haul" selected>Interstate Long-Haul (300+ Miles)</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="trMvr">Driver MVR &amp; FMCSA CSA BASIC Tier</label>
+            <select id="trMvr">
+              <option value="clean" selected>Clean MVRs &amp; No Alert BASICs</option>
+              <option value="minor">1–2 Minor Moving / HOS Citations</option>
+              <option value="adverse">Alert BASIC Score or Prior At-Fault Loss</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="trRegion">Garaging State Region</label>
+            <select id="trRegion">
+              <option value="southeast" selected>Southeast (FL, GA, SC, NC, TN, AL)</option>
+              <option value="northeast">Northeast (NY, NJ, PA, MA, CT)</option>
+              <option value="midwest">Midwest (OH, IL, MI, IN, WI, MN)</option>
+              <option value="southwest">Southwest &amp; Texas (TX, AZ, NV, CO, OK)</option>
+              <option value="west_coast">West Coast (CA, WA, OR)</option>
+            </select>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="trDownloadMd">Download Renewal Packet &amp; 60-Day Checklist (.md)</button>
+          <button type="button" class="btn btn-outline" id="trDownloadCsv">Download CSV Estimate (.csv)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Estimated Fleet Renewal Band &amp; Installment Plan</h2>
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-label">Median Annual Per-Truck Rate</div>
+            <div class="kpi-val" id="trPerTruckKpi">$18,320</div>
+            <div class="kpi-sub" id="trPerTruckRange">Band: $16,122 – $21,251 / unit</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Total Fleet Annual Median</div>
+            <div class="kpi-val" id="trFleetKpi">$54,960</div>
+            <div class="kpi-sub" id="trFinanceSub">20% Down ($10,992) + 10x $4,397/mo</div>
+          </div>
+        </div>
+
+        <div class="ppc-slot" id="trPpcSlot" data-ppc-slot="commercial_trucking" data-ppc-network="Marketcall">
+          <div class="ppc-slot-header" id="trPpcHeader">Marketcall Inbound Commercial Trucking Desk</div>
+          <a class="ppc-call-btn" id="trPpcLink" href="tel:+18445550191">Call for Same-Day BMC-91X Quote: 1-844-555-0191</a>
+          <p class="ppc-disclosure" id="trPpcDisclosure">Mon–Fri 8:00 AM – 8:00 PM ET • 100% consumer-initiated inbound call • Zero outbound callbacks</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>60-Day Commercial Fleet Renewal Cliff Action Checklist</caption>
+            <thead>
+              <tr>
+                <th scope="col">Window</th>
+                <th scope="col">Carrier Action Item</th>
+                <th scope="col">Underwriting Impact</th>
+              </tr>
+            </thead>
+            <tbody id="trChecklistBody">
+              <tr><td><strong>T-60 Days</strong></td><td>Request 3–5 Year Currently Valued Loss Runs &amp; IFTA Mileage</td><td>Unlocks specialty MGAs early</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>FMCSA Financial Responsibility &amp; Filing Reference Schedule (49 CFR Part 387)</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Federal Minimum Liability Requirements &amp; Electronic Filing Forms for For-Hire Motor Carriers</caption>
+          <thead>
+            <tr>
+              <th scope="col">Commodity / GVWR Class</th>
+              <th scope="col">49 CFR Citation</th>
+              <th scope="col" class="num">FMCSA Statutory Minimum</th>
+              <th scope="col" class="num">Broker Contract Standard</th>
+              <th scope="col">Required FMCSA Filings</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>General Non-Hazardous Freight (≥10,001 lbs)</td><td>49 CFR § 387.9(1)</td><td class="num">$750,000</td><td class="num">$1,000,000</td><td>BMC-91 / BMC-91X + MCS-90</td></tr>
+            <tr><td>Oil &amp; Listed Hazardous Waste / Auto Haulers</td><td>49 CFR § 387.9(2)</td><td class="num">$1,000,000</td><td class="num">$1,000,000</td><td>BMC-91X + MCS-90</td></tr>
+            <tr><td>Bulk Explosives, Poison Gas &amp; Hazmat Tanks</td><td>49 CFR § 387.9(3)</td><td class="num">$5,000,000</td><td class="num">$5,000,000</td><td>BMC-91X + MCS-90 + Hazmat Permit</td></tr>
+            <tr><td>Light Commercial Freight (&lt;10,001 lbs Non-Hazmat)</td><td>49 CFR § 387.303(b)(1)</td><td class="num">$300,000</td><td class="num">$1,000,000</td><td>BMC-91X</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container header-row">
+      <div>
+        <strong>RBVIV Systems</strong> • Zero-TCPA Consumer-Initiated Inbound Pay-Per-Call Estimator Network v2.0.0<br>
+        Contact: <a href="mailto:ops@rbviv-x402.workers.dev">ops@rbviv-x402.workers.dev</a> • GitHub: <a href="https://github.com/raybv-iv" target="_blank" rel="noopener">https://github.com/raybv-iv</a>
+      </div>
+      <div>100% Client-Side Estimates • Zero Phone Lead Capture Forms • Zero Outbound Dialing</div>
+    </div>
+  </footer>
+  <script src="./assets/ppc-config.js"></script>
+  <script src="./assets/engine.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>
