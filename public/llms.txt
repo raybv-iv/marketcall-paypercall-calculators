@@ -6,3 +6,6 @@
 - FMCSA Motor Carrier Authority & Commercial Fleet Insurance Estimator + 60-Day Renewal Cliff Checklist: ./commercial-trucking-insurance.html
 - Regional Emergency HVAC, Roof Replacement & Commercial Plumbing Estimator: ./emergency-hvac-roofing-plumbing.html
 - Studio: RBVIV Systems (ops@rbviv-x402.workers.dev | https://github.com/raybv-iv)
+- Live Paid Apify WCAG/EAA Auditor: https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
+- Live Paid Apify CFTC & Event-Contract Clash Matrix: https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes
+- Live Paid Apify IPv4 ARIN Pre-Escrow Auditor: https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene
