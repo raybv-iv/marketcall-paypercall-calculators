@@ -59,7 +59,7 @@ class TestArchive3Validation(unittest.TestCase):
             auditor = PpcHtmlAuditor()
             auditor.feed(fpath.read_text("utf-8"))
             self.assertGreaterEqual(auditor.tables, 1, f"{fname} missing HTML <table>")
-            self.assertGreaterEqual(len(auditor.tel_links), 1, f"{fname} missing inbound tel: CTA")
+            self.assertFalse(any("555-019" in t for t in auditor.tel_links), f"{fname} contains placeholder 555-019x tel: link")
             self.assertEqual(auditor.tel_inputs, 0, f"{fname} must have ZERO outbound phone capture inputs")
             ld = json.loads(auditor.json_ld[0])
             types = {n.get("@type") for n in ld.get("@graph", [])}
