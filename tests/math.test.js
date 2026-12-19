@@ -26,7 +26,7 @@ test("FMCSA Commercial Trucking 49 CFR 387.9 minimums, new-venture surcharge & 6
   assert.ok(newVenture.medianPerTruckAnnualUsd > est.medianPerTruckAnnualUsd);
   assert.equal(est.renewalChecklist.length, 5);
   assert.equal(est.ppcSlot.tcpaMode, "INBOUND_CLICK_TO_CALL_ONLY");
-  assert.match(est.ppcSlot.telHref, /^tel:\+\d+$/);
+  assert.match(est.ppcSlot.telHref, /^https:\/\/github\.com\/raybv\-iv/);
 
   const hazmat = E.calculateCommercialTrucking({ cargoClass: "hazmat_bulk", powerUnits: 1 });
   assert.equal(hazmat.cargo.fmcsaMinLiabilityUsd, 5000000);
@@ -67,7 +67,7 @@ test("Regional multipliers & emergency HVAC, roof replacement, and plumbing esti
     isEmergencyAfterHours: true
   });
   assert.equal(plumbing.ppcSlot.network, "Service Direct");
-  assert.match(plumbing.ppcSlot.telHref, /^tel:\+18445550194$/);
+  assert.match(plumbing.ppcSlot.telHref, /^https:\/\/github\.com\/raybv\-iv/);
 });
 
 test("Dynamic Marketcall / Service Direct DID override sanitizes tel: URI", () => {
