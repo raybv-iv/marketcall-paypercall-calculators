@@ -1,10 +1,10 @@
 {
-  "name": "marketcall-paypercall-calculators-hub",
+  "name": "marketcall-paypercall-calculators",
   "version": "2.0.0",
   "description": "Inbound Pay-Per-Call estimator suite: FMCSA Commercial Trucking Insurance Renewal + 60-Day Cliff Checklist and Regional Emergency HVAC, Roof Replacement & Commercial Plumbing Estimators.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/raybv-iv/marketcall-paypercall-calculators-hub.git"
+    "url": "https://github.com/raybv-iv/marketcall-paypercall-calculators.git"
   },
   "author": "RBVIV Systems <290066404+raybv-iv@users.noreply.github.com>",
   "license": "MIT",
