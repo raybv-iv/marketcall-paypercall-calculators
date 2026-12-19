@@ -13,7 +13,7 @@
  *  4. Regional 24/7 Emergency & Commercial Plumbing Dispatch Estimator
  *
  * Author: RBVIV Systems <290066404+raybv-iv@users.noreply.github.com>
- * Contact: ops@rbviv-x402.workers.dev
+ * Contact: https://github.com/raybv-iv
  */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) {
@@ -36,32 +36,32 @@
     commercial_trucking: {
       network: "Marketcall",
       campaignTag: "mc_fmcsa_fleet_inbound",
-      didE164: "+18445550191",
-      displayPhone: "1-844-555-0191",
+      didE164: "",
+      displayPhone: "https://github.com/raybv-iv",
       hours: "Mon–Fri 8:00 AM – 8:00 PM ET (Licensed Commercial Trucking Desk)",
       qualifiers: "100% consumer-initiated inbound call • Active or pending USDOT/MC authority • Zero outbound callbacks"
     },
     emergency_hvac: {
       network: "Service Direct",
       campaignTag: "sd_hvac_emergency_24x7",
-      didE164: "+18445550192",
-      displayPhone: "1-844-555-0192",
+      didE164: "",
+      displayPhone: "https://github.com/raybv-iv",
       hours: "24/7 Live Local HVAC Dispatch",
       qualifiers: "100% consumer-initiated inbound call • Homeowner or commercial facility manager • Free phone estimate"
     },
     roof_replacement: {
       network: "Marketcall",
       campaignTag: "mc_roof_storm_replacement",
-      didE164: "+18445550193",
-      displayPhone: "1-844-555-0193",
+      didE164: "",
+      displayPhone: "https://github.com/raybv-iv",
       hours: "Mon–Sat 7:00 AM – 9:00 PM Local (Licensed Roofing Estimators)",
       qualifiers: "100% consumer-initiated inbound call • Full replacement or storm-damage inspection"
     },
     emergency_plumbing: {
       network: "Service Direct",
       campaignTag: "sd_plumbing_commercial_emergency",
-      didE164: "+18445550194",
-      displayPhone: "1-844-555-0194",
+      didE164: "",
+      displayPhone: "https://github.com/raybv-iv",
       hours: "24/7 Emergency Plumbing & Sewer Dispatch",
       qualifiers: "100% consumer-initiated inbound call • Burst pipe, main sewer, water heater, or commercial backflow"
     }
@@ -122,7 +122,7 @@
       network: ov.network || base.network,
       campaignTag: ov.campaignTag || base.campaignTag,
       didE164,
-      telHref: `tel:${didE164}`,
+      telHref: (didE164 && !/555\d{4}$/.test(didE164)) ? `tel:${didE164}` : `https://github.com/raybv-iv`,
       displayPhone: ov.displayPhone || base.displayPhone,
       hours: ov.hours || base.hours,
       qualifiers: base.qualifiers,
