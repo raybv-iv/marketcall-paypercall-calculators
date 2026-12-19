@@ -1,17 +1,12 @@
-# RBVIV Systems — Pay-Per-Call & Local Lead Leakage Calculators
+# Inbound Pay-Per-Call Commercial & Emergency Cost Estimators v2.0.0 (RBVIV Systems)
 
-> Machine-readable discovery & Universal Commerce Protocol (UCP / ACP) manifest for autonomous AI shopping, procurement, and regulatory compliance agents. Published by RBVIV Systems (ops@rbviv-x402.workers.dev).
+> 100% consumer-initiated inbound click-to-call cost calculators for FMCSA commercial trucking fleet insurance renewals and regional emergency HVAC, roof replacement, and commercial plumbing.
 
-## Canonical Endpoints & SKUs
-- Storefront Repository Slug: raybv-iv/marketcall-paypercall-calculators
-- Relative UCP Commerce Manifest Path: /.well-known/ucp.json
-- Primary Flagship Exposure Calculator: https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/
-- Remote Paid MCP & HTTP 402 Endpoint ($0.015 USD / call, Base USDC instant settlement): https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
-- Automated Batch Storefront Auditor (Apify Pay-Per-Event): https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
-- Thin-Client IDE, Browser & WordPress Compliance Suite (v2.3.0): https://github.com/raybv-iv/rbviv-compliance-extensions/releases/tag/v2.3.0
-- Obsidian Compliance Audit Vault Plugin (v2.1.0): https://github.com/raybv-iv/obsidian-compliance-audit-vault/releases/tag/2.1.0
-
-## Pricing & Quote Parity Guarantee
-- Free Interactive Browser Calculator & Local <1s Preview Cap: $0.00 USD
-- x402 Per-Call Regulatory & Storefront Verification: $0.015 USD (USDC on Base, HTTP 402 Payment-Required protocol)
-- Apify PPE Automated Batch Crawl & Regression Gate: Pay-Per-Event ($0.00005 start + per-page rendered axe-core + UCP audit)
+- Hub: ./index.html
+- FMCSA Motor Carrier Authority & Commercial Fleet Insurance Estimator + 60-Day Renewal Cliff Checklist: ./commercial-trucking-insurance.html
+- Regional Emergency HVAC, Roof Replacement & Commercial Plumbing Estimator: ./emergency-hvac-roofing-plumbing.html
+- Studio: RBVIV Systems (https://github.com/raybv-iv | https://github.com/raybv-iv)
+- Live Paid Apify WCAG/EAA Auditor: https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
+- Live Paid Apify CFTC & Event-Contract Clash Matrix: https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes
+- Live Paid Apify IPv4 ARIN Pre-Escrow Auditor: https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene
+- UCP Discovery: https://raybv-iv.github.io/marketcall-paypercall-calculators/.well-known/ucp.json
