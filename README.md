@@ -10,5 +10,5 @@ High-converting, **100% consumer-initiated inbound click-to-call (`tel:`)** esti
 ## Studio Identity
 - **Author:** `RBVIV Systems`
 - **Git Author:** `RBVIV Systems <290066404+raybv-iv@users.noreply.github.com>`
-- **Email:** `ops@rbviv-x402.workers.dev`
+- **Email:** `https://github.com/raybv-iv`
 - **GitHub:** `https://github.com/raybv-iv`
