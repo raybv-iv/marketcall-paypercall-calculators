@@ -1,0 +1,44 @@
+{
+  "ucp_version": "2026-12",
+  "merchant": {
+    "name": "RBVIV Systems",
+    "contact": "https://github.com/raybv-iv",
+    "intake_url": "https://github.com/raybv-iv/marketcall-paypercall-calculators/issues",
+    "repo_slug": "raybv-iv/marketcall-paypercall-calculators",
+    "llms_txt_path": "/llms.txt",
+    "ucp_manifest_path": "/.well-known/ucp.json",
+    "zero_pii": true
+  },
+  "agent_protocols": [
+    "UCP-1.0",
+    "ACP-1.0",
+    "MCP-2025-11-25",
+    "x402-Base-USDC"
+  ],
+  "catalog": [
+    {
+      "sku": "rbviv-marketcall-paypercall-calculators-interactive-preview",
+      "name": "RBVIV Systems \u2014 Commercial Inbound Pay-Per-Call Calculators (Interactive Web Preview)",
+      "price": "0.00",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://raybv-iv.github.io/marketcall-paypercall-calculators/"
+    },
+    {
+      "sku": "rbviv-marketcall-paypercall-calculators-mcp-call",
+      "name": "RBVIV Systems \u2014 Commercial Inbound Pay-Per-Call Calculators (Metered x402 MCP Call)",
+      "price": "0.015",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"
+    },
+    {
+      "sku": "rbviv-marketcall-paypercall-calculators-apify-batch",
+      "name": "RBVIV Systems \u2014 Commercial Inbound Pay-Per-Call Calculators (Apify PPE Batch)",
+      "price": "0.025",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://apify.com/rbviv-systems/county-solar-permits-southeast"
+    }
+  ]
+}
