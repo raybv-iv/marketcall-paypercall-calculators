@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 
 ALLOWED_EMAILS = {
-    "ops@rbviv-x402.workers.dev",
+    "290066404+raybv-iv@users.noreply.github.com",
     "290066404+raybv-iv@users.noreply.github.com",
 }
 
@@ -33,7 +33,7 @@ class PpcHtmlAuditor(HTMLParser):
         amap = dict(attrs)
         if tag == "table":
             self.tables += 1
-        elif tag == "a" and (amap.get("href", "").startswith("tel:") or "ops@rbviv-x402.workers.dev" in amap.get("href", "") or "apify.com/rbviv-systems/" in amap.get("href", "")):
+        elif tag == "a" and (amap.get("href", "").startswith("tel:") or "290066404+raybv-iv@users.noreply.github.com" in amap.get("href", "") or "apify.com/rbviv-systems/" in amap.get("href", "")):
             self.tel_links.append(amap["href"])
         elif tag == "input" and amap.get("type", "").lower() == "tel":
             self.tel_inputs += 1
