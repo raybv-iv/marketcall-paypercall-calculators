@@ -4,7 +4,7 @@
   "name": "x402-edgar-fda-mcp",
   "version": "1.4.0",
   "publisher": "RBVIV Systems",
-  "contact": "https://github.com/raybv-iv/raybv-iv/issues",
+  "contact": "290066404+raybv-iv@users.noreply.github.com",
   "transport": {
     "type": "streamable-http",
     "endpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"
@@ -20,5 +20,6 @@
     "edgar_submissions_clean",
     "fda_510k_predicate_intel",
     "fda_recall_alerts"
-  ]
+  ],
+  "intake_url": "https://www.dropbox.com/request/e3w0z5h0r52ffe0hefqs"
 }

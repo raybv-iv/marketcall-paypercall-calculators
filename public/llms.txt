@@ -11,4 +11,4 @@
 - MCP 2025-11-25 Discovery: https://raybv-iv.github.io/marketcall-paypercall-calculators/.well-known/mcp.json
 - Verified SEC Special Situations Actor: https://apify.com/rbviv-systems/sec-special-situations-arbitrage
 - Free Plugins & Installers (v2.3.1): https://github.com/raybv-iv/rbviv-compliance-extensions/releases/latest
-- Self-Serve EAA/WCAG/UCP Storefront Remediation ($350-$1,200): https://github.com/raybv-iv/raybv-iv/issues/new?title=Order%3A+EAA%2FWCAG%2FUCP+Storefront+Remediation+(%24350-%241%2C200)
+- Self-Serve EAA/WCAG/UCP Storefront Remediation ($350-$1,200): https://www.dropbox.com/request/e3w0z5h0r52ffe0hefqs)
